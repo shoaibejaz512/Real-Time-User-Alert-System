@@ -1,4 +1,8 @@
-⚡ Pulse: Real-Time User & Notification System
+<h1>
+  <strong>
+  ⚡ Pulse: Real-Time User & Notification System
+  </strong>
+</h1>
 
 Pulse is a sleek and dynamic JavaScript project for managing users and receiving instant notifications. Whether you’re building dashboards, admin panels, or just want a professional-grade user management system, Pulse makes it effortless, fast, and visually appealing.
 
@@ -16,7 +20,8 @@ Scalable & Reliable: Perfect for personal projects or professional dashboards.
 
 💻 Demo
 
-Check out the live demo here: Live Demo
+
+Check out the live demo here: <h3>https://shoaibejaz512.github.io/Real-Time-User-Alert-System</h3>
 
 GitHub Repository: View on GitHub
 
